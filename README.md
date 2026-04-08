@@ -8,6 +8,8 @@
 Advanced Object-Oriented Programming academic project (L2 Informatique, 
 2024/2025) at the University of Bordeaux.
 
+![Gameplay](gameplay.png)
+
 The game runs on a JavaFX game loop and features dynamic level transitions,
 an energy/disease system, insecticide mechanics, and randomized enemy 
 spawning. The player controls a gardener who must collect carrots to open 
