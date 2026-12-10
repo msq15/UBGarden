@@ -15,10 +15,6 @@ an energy/disease system, insecticide mechanics, and randomized enemy
 spawning. The player controls a gardener who must collect carrots to open 
 doors, survive wasp and hornet attacks, and rescue a hidden hedgehog.
 
-## Author
-**Mohammed Squalli Houssaini**  
-*L3 MIAGE — Université de Bordeaux*
-
 ## Gameplay Features
 - **Game Loop**: 60 FPS JavaFX `AnimationTimer` handling rendering, 
   physics, and input processing.
@@ -55,8 +51,8 @@ doors, survive wasp and hornet attacks, and rescue a hidden hedgehog.
 
 ### Installation & Execution
 ```bash
-git clone https://github.com/msq15/UBGarden-student-2025.git
-cd UBGarden-student-2025
+git clone https://github.com/msq15/UBGarden.git
+cd UBGarden
 chmod +x gradlew        # Linux/macOS/WSL only
 ./gradlew run
 ```
